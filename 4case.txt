@@ -1,0 +1,45 @@
+
+با if , elif , else
+
+
+#!/bin/bash
+read -p "Enter your car name" car
+if [[ $car == Tesla ]] ;then
+echo "This car is from the US"
+elif [[ $car == Mazda || $car == Honda || $car == Toyota ]] ;then
+echo "This is japanies car "
+else
+echo "I dont Know that"
+fi 
+----------------------------------
+همین کد با case
+
+#!/bin/bash
+read -p "Enter your car name" car
+case $car in
+Tesla)
+echo "this car is from the US"
+;;
+Toyota | Mazda | Honda )
+echo "this car is from the Japan"
+;;
+*)
+echo "I dont Know this car from whatever"
+esac
+
+
+------------------------------------------
+anothe example from case
+
+#!/usr/bin/env bash
+admin="mohsen"
+read -p "Enter username: " username
+
+case "$username:$(id -u)" in
+    mohsen:1000)
+        echo "Welcome admin"
+        ;;
+    *)
+        echo "Access denied"
+        ;;
+esac

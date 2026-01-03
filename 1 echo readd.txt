@@ -1,0 +1,9 @@
+# this code is an example as how we can take a variable in Bash Scripting
+#! /bin/bash
+echo "Hello
+What is your name?"
+read name
+echo "Ok you are $name "
+echo " How old are you $name ?"
+read age
+echo "so young"

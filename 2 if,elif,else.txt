@@ -1,0 +1,19 @@
+# This code take 2 variable and with use of IF,ELIF,ELSE compare it together 
+
+#!/usr/bin/env bash
+read v1
+read v2
+
+if 
+[[ $v1 > $v2 ]]; then
+echo "$v1 is higher than $v2"
+
+elif 
+[[ $v1 < $v2 ]]; then
+echo "$v2 is more than $v1"
+else
+echo "two amount is equal"
+fi
+
+-------------------------------------------
+

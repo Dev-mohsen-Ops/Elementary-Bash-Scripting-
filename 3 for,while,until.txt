@@ -1,0 +1,61 @@
+A few elementry example of FOR,WHILE,UNTIL
+
+
+#!/usr/bin/env bash
+#hasan=(a b c d e f g)
+#for i in  ${hasan[@]} ; do
+#echo $i
+#done
+
+
+#arr=(a b c d e f g)
+#for  (( i=0; i<${#arr[@]}; i++)); do
+#echo "${arr[$i]}"
+#done
+
+
+#arr=(a b c d e f )
+#i=0
+#while [[ $i -lt ${#arr[@]} ]]; do
+#echo ${arr[$i]}
+#i=$(expr $i + 1)
+#i=$i+1
+#done
+
+
+#arr=(a b c d e f)
+#i=0
+#while [[ $i < ${#arr[@]} ]]; do
+#echo ${arr[$i]}
+#((i++))
+#done
+
+
+
+#for i in {1..10}; do
+#echo $i
+#done
+
+
+#arr=(a b c d e f g)
+#for i in "${arr[@]}" ; do
+#echo $i
+#for j in "${arr[@]}" ; do
+#echo $j 
+#continue 9
+#done
+#done
+
+
+#i=0
+#while [[ $i < 5 ]]; do
+#echo i is currently $i
+#i=$[$i+1]
+#done
+
+
+i=5
+until [[ $i = 10 ]]; do
+echo $i
+i=$[$i+1]
+done
